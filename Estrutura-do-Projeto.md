@@ -1,4 +1,4 @@
-# Arquitetura do Projeto
+# Arquitetura do Código
 
 
 Para modelagem da arquitetura do sistema foi utilizado o padrão de Ports and Adapters ou mais conhecido como Arquitetura Hexagonal. 
