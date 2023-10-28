@@ -14,7 +14,7 @@ Isso garante a manutenabilidade e testabilidade do sistema.
 Abaixo temos o desenho conceitual dessa arquitetura:
 
 
-![Hexagonal.jpg](docs%2Fimages%2FHexagonal.jpg)
+![Hexagonal.jpg](docs/images/Hexagonal.jpg)
 
 
 # Organização dos Módulos:
