@@ -3,20 +3,6 @@
 Projeto para aplicação de conhecimentos da Fase 1 da Pós-Graduação em SOFTWARE ARCHITECTURE da FIAP
 
 
-# Arquitetura do Projeto
-
-
-Para modelagem da arquitetura do sistema foi utilizado o padrão de Ports and Adapters ou mais conhecido como Arquitetura Hexagonal. 
-
-Isso garante a manutenabilidade e testabilidade do sistema.
-
-
-Abaixo temos o desenho conceitual dessa arquitetura:
-
-
-![Hexagonal.jpg](docs/images/Hexagonal.jpg)
-
-
 # Organização dos Módulos:
 
 
