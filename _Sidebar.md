@@ -1,9 +1,4 @@
-.Home
-[%collapsible]# > 
-====
-. link:./subitem1[Subitem 1]
-. link:./subitem2[Subitem 2]
-====
+# [Home][home]
 # [Estrutura do Projeto][estrutura]
 # [Guia de Uso das APIs][guia-de-uso]
 
