@@ -29,16 +29,6 @@ Na pasta raiz do projeto rodar o comando abaixo:
 ```
 
 
-Existem duas formas de acessar a documentação das APIs da aplicação:
 
-
-# Swagger
-
-http://localhost:8080/swagger-ui/index.html
-
-
-# ReDoc
-
-http://localhost:8080
 
 
