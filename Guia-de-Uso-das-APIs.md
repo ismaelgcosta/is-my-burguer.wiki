@@ -40,6 +40,8 @@ Para mais detalhes da utilização dessas APIs [Clique Aqui](https://github.com/
 
 # Passo 4 - Cupom de Desconto (Não disponível atualmente)
 
+<img src="https://github.com/ismaelgcosta/is-my-burguer/blob/21aacd34852330fe776ccd8b1fa94e8ad2b08168/docs/images/In-Development.png" height="100px"/>
+
 Essa funcionalinade está em construção e será liberada futuramente
 
 # Passo 5 - Controle de Pedidos
