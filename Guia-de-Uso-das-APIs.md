@@ -38,7 +38,11 @@ Após a execução dos serviços anteriores já é possível cadastrar o pedido 
 
 Para mais detalhes da utilização dessas APIs [Clique Aqui](https://github.com/ismaelgcosta/is-my-burguer/wiki/API-de-Pedidos)
 
-# Passo 4 - Controle de Pedidos
+# Passo 4 - Cupom de Desconto (Não disponível atualmente)
+
+Essa funcionalinade está em construção e será liberada futuramente
+
+# Passo 5 - Controle de Pedidos
 
 Hoje existem 4 serviços no grupo de serviços de Controle de Pedidos:
 
