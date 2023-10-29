@@ -52,7 +52,7 @@ Caso seja necessário alterar a descrição ou preço, ou categoria de um Produt
 
 `PUT -> http://localhost:8080/produtos/{produtoId} ` 
 
-Utilizando um requisição semelhante a que exibida abaixo com o Header `application/json` , para o exemplo informado passamos o ProdutoId `298d1869-2051-40d4-a103-02f1c73be0a6` :
+Utilizando um requisição semelhante a que exibida abaixo com o Header `application/json` , para o exemplo informado passamos o ProdutoId `be57a672-6456-43b6-b1cc-834a132c470f` :
 
 ``` json
 {
@@ -62,6 +62,28 @@ Utilizando um requisição semelhante a que exibida abaixo com o Header `applica
 }
 
 ```
-Será retornado o HTTP Status 204 confirmando que a alteração foi realizada com sucesso. Também é possível 
+Será retornado o HTTP Status 204 confirmando que a alteração foi realizada com sucesso. Também é possível consultar novamente o produto a partir do Passo 1 para confirmar a alteração
 
-`be57a672-6456-43b6-b1cc-834a132c470f`
+
+### Passo 4 - Inativar Produtos existentes: (Opcional)
+
+Caso seja necessário inativar um Produto existente no cardápio é possível fazer através do serviço:
+
+`DELETE -> http://localhost:8080/produtos/{produtoId} ` 
+
+Para o exemplo informado passamos o ProdutoId `be57a672-6456-43b6-b1cc-834a132c470f`. 
+Será retornado o HTTP Status 204 confirmando que a alteração foi realizada com sucesso. Ao consultar novamente o Produto ele não será mais encontrado no sistema, retornando o erro abaixo
+
+
+``` json
+{
+    "type": "about:blank",
+    "title": "Produto não foi encontrado",
+    "status": 404,
+    "detail": "Produto não foi encontrado",
+    "instance": "/produtos/be57a672-6456-43b6-b1cc-834a132c470f",
+    "timestamp": "2023-10-29T05:04:28.409617847Z"
+}
+
+```
+
