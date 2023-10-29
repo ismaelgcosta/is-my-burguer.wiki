@@ -27,7 +27,7 @@ Hoje existem 4 serviços no grupo de serviços de Cliente:
 Após a execução dos serviços do grupo de Produtos opcionalmente pode ser consultado/cadastrado um cliente no sistema para identificação dele 
 na criação do Pedido.
 
-Para mais detalhes da utilização dessas APIs [Clique Aqui](https://github.com/ismaelgcosta/is-my-burguer/wiki/API-de-Produtos)
+Para mais detalhes da utilização dessas APIs [Clique Aqui](https://github.com/ismaelgcosta/is-my-burguer/wiki/API-de-Clientes)
 
 # Passo 3 - Cadastro de Pedidos
 
