@@ -1,5 +1,5 @@
 Para facilitar os testes dessa API está disponibilizada uma Collection para uso no Postman.
-Para baixá-la [Clique Aqui](https://raw.githubusercontent.com/ismaelgcosta/is-my-burguer/main/is-my-burguer%20-%20Gerenciamento%20de%20Pedidos.postman_collection.json.
+Para baixá-la [Clique Aqui](https://raw.githubusercontent.com/ismaelgcosta/is-my-burguer/main/is-my-burguer%20-%20Gerenciamento%20de%20Pedidos.postman_collection.json).
 
 Para aprender como importar a Collection no [Postman](https://www.postman.com/) [Clique Aqui](https://apidog.com/blog/how-to-import-export-postman-collection-data/)
 
