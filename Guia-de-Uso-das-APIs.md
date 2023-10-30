@@ -51,4 +51,4 @@ Hoje existem 4 serviços no grupo de serviços de Controle de Pedidos:
 ![](https://github.com/ismaelgcosta/is-my-burguer/blob/cef10b99cf8550d1644a72a85ca0bd1370344dd9/docs/images/API-Controle-De-Pedidos.png)
 Após o pagamento do Pedido ele é enviado automaticamente para fila e já é possível consultá-lo e mudar seu status para em preparação e finalizado.
 
-Para mais detalhes da utilização dessas APIs [Clique Aqui](https://github.com/ismaelgcosta/is-my-burguer/wiki/API-de-Pedidos)
+Para mais detalhes da utilização dessas APIs [Clique Aqui](https://github.com/ismaelgcosta/is-my-burguer/wiki/Controle-de-Pedidos)
